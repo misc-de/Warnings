@@ -1,0 +1,11 @@
+#!/usr/bin/env python3
+# Warnings: the window, or with --watch one check for new warnings (the user timer)
+import gettext
+import sys
+
+sys.path.insert(0, "@PKGDATADIR@")
+gettext.bindtextdomain("@DOMAIN@", "@LOCALEDIR@")
+
+from warnings_app import main  # noqa: E402
+
+sys.exit(main())

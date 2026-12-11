@@ -1,0 +1,285 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: warnings-de 0.1\n"
+"Report-Msgid-Bugs-To: https://github.com/misc-de/Warnings/issues\n"
+"PO-Revision-Date: 2026-12-11 10:00+0100\n"
+"Last-Translator: misc-de\n"
+"Language-Team: none\n"
+"Language: pl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+#. Translators: date and time, strftime format (%e day, %b month, %H:%M time)
+#: src/ui.py:49
+msgid "%b %e, %H:%M"
+msgstr "%e %b, %H:%M"
+
+#: src/ui.py:57 src/warnings_app.py:111 src/warnings_app.py:129
+msgid "Add Place"
+msgstr "Dodaj miejsce"
+
+#: src/ui.py:67
+msgid "Town or Municipality"
+msgstr "Miasto lub gmina"
+
+#: src/ui.py:71 src/ui.py:108
+msgid "Places in Germany"
+msgstr "Miejsca w Niemczech"
+
+#: src/ui.py:94
+msgid "Searching…"
+msgstr "Wyszukiwanie…"
+
+#: src/ui.py:104
+msgid "The search is not available. Is the phone online?"
+msgstr "Wyszukiwanie jest niedostępne. Czy telefon jest online?"
+
+#: src/ui.py:106
+msgid "No place found"
+msgstr "Nie znaleziono miejsca"
+
+#: src/ui.py:120
+msgid "Adding…"
+msgstr "Dodawanie…"
+
+#: src/ui.py:126
+msgid "The place could not be added. Is the phone online?"
+msgstr "Nie udało się dodać miejsca. Czy telefon jest online?"
+
+#: src/warnings_app.py:47
+msgid "All Levels"
+msgstr "Wszystkie poziomy"
+
+#: src/warnings_app.py:47
+msgid "Moderate and Up"
+msgstr "Od umiarkowanego"
+
+#: src/warnings_app.py:48
+msgid "Severe and Up"
+msgstr "Od poważnego"
+
+#: src/warnings_app.py:48
+msgid "Extreme Only"
+msgstr "Tylko ekstremalne"
+
+#: src/warnings_app.py:52
+msgid "Extreme"
+msgstr "Ekstremalne"
+
+#: src/warnings_app.py:52
+msgid "Severe"
+msgstr "Poważne"
+
+#: src/warnings_app.py:52
+msgid "Moderate"
+msgstr "Umiarkowane"
+
+#: src/warnings_app.py:53
+msgid "Minor"
+msgstr "Niewielkie"
+
+#: src/warnings_app.py:53
+msgid "Notice"
+msgstr "Informacja"
+
+#: src/warnings_app.py:78 src/warnings_app.py:141 src/warnings_app.py:369
+#: src/warnings_app.py:375 src/warnings_app.py:473 src/warnings_watch.py:145
+#: src/warnings_watch.py:148
+msgid "Warnings"
+msgstr "Ostrzeżenia"
+
+#: src/warnings_app.py:103
+msgid "Refresh"
+msgstr "Odśwież"
+
+#: src/warnings_app.py:107 src/warnings_app.py:331
+msgid "Settings"
+msgstr "Ustawienia"
+
+#: src/warnings_app.py:108
+msgid "About Warnings"
+msgstr "O Ostrzeżeniach"
+
+#: src/warnings_app.py:110
+msgid "Main Menu"
+msgstr "Menu główne"
+
+#: src/warnings_app.py:122
+msgid "No Places"
+msgstr "Brak miejsc"
+
+#: src/warnings_app.py:123
+msgid "Get warnings for where you are and for places you care about, such as your parents' town"
+msgstr "Ostrzeżenia dla miejsca, w którym jesteś, i dla ważnych dla ciebie miejsc, np. miasta twoich rodziców"
+
+#: src/warnings_app.py:127 src/warnings_app.py:177
+msgid "Use Current Location"
+msgstr "Użyj bieżącej lokalizacji"
+
+#: src/warnings_app.py:148 src/warnings_app.py:334
+msgid "Current Location"
+msgstr "Bieżąca lokalizacja"
+
+#: src/warnings_app.py:170
+msgid "Remove Place"
+msgstr "Usuń miejsce"
+
+#: src/warnings_app.py:189
+msgid "Locating…"
+msgstr "Ustalanie lokalizacji…"
+
+#: src/warnings_app.py:191
+msgid "Location not available"
+msgstr "Lokalizacja niedostępna"
+
+#: src/warnings_app.py:192
+msgid "Allow the location for Warnings or try again outside"
+msgstr "Zezwól Ostrzeżeniom na lokalizację lub spróbuj ponownie na zewnątrz"
+
+#: src/warnings_app.py:199
+msgid "Loading…"
+msgstr "Wczytywanie…"
+
+#: src/warnings_app.py:201
+msgid "Could not load the warnings"
+msgstr "Nie udało się wczytać ostrzeżeń"
+
+#: src/warnings_app.py:202 src/warnings_app.py:404
+msgid "Is the phone online?"
+msgstr "Czy telefon jest online?"
+
+#: src/warnings_app.py:204
+msgid "No Warnings"
+msgstr "Brak ostrzeżeń"
+
+#: src/warnings_app.py:291
+msgid "Warnings are only available for places in Germany"
+msgstr "Ostrzeżenia są dostępne tylko dla miejsc w Niemczech"
+
+#: src/warnings_app.py:309
+#, python-format
+msgid "%s removed"
+msgstr "Usunięto: %s"
+
+#: src/warnings_app.py:309
+msgid "Undo"
+msgstr "Cofnij"
+
+#: src/warnings_app.py:333
+msgid "Places"
+msgstr "Miejsca"
+
+#: src/warnings_app.py:335
+msgid "Warnings for where the phone is"
+msgstr "Ostrzeżenia dla miejsca, w którym jest telefon"
+
+#: src/warnings_app.py:340
+msgid "Notifications"
+msgstr "Powiadomienia"
+
+#: src/warnings_app.py:341
+msgid "Checked every 10 minutes"
+msgstr "Sprawdzane co 10 minut"
+
+#: src/warnings_app.py:342
+msgid "Notify of New Warnings"
+msgstr "Powiadamiaj o nowych ostrzeżeniach"
+
+#: src/warnings_app.py:344
+msgid "Weather Warnings"
+msgstr "Ostrzeżenia pogodowe"
+
+#: src/warnings_app.py:345
+msgid "Warnings of the other sources always come"
+msgstr "Ostrzeżenia z innych źródeł przychodzą zawsze"
+
+#: src/warnings_app.py:373
+msgid "Warnings of civil protection, the weather service, the flood centers and the police"
+msgstr "Ostrzeżenia ochrony ludności, służby pogodowej, centrów powodziowych i policji"
+
+#: src/warnings_app.py:377
+msgid "From warnung.bund.de, the source of the NINA app"
+msgstr "Z warnung.bund.de, źródła aplikacji NINA"
+
+#: src/warnings_app.py:378
+msgid "Districts"
+msgstr "Powiaty"
+
+#: src/warnings_app.py:380
+msgid "Place Search"
+msgstr "Wyszukiwanie miejsc"
+
+#: src/warnings_app.py:403
+msgid "Could not load the warning"
+msgstr "Nie udało się wczytać ostrzeżenia"
+
+#: src/warnings_app.py:405
+msgid "Try Again"
+msgstr "Spróbuj ponownie"
+
+#: src/warnings_app.py:443
+#, python-format
+msgid "%(from)s until %(until)s"
+msgstr "%(from)s do %(until)s"
+
+#: src/warnings_app.py:445
+msgid "Issued by"
+msgstr "Wydane przez"
+
+#: src/warnings_app.py:445
+msgid "Issued"
+msgstr "Wydano"
+
+#: src/warnings_app.py:446
+msgid "Valid"
+msgstr "Ważne"
+
+#: src/warnings_app.py:446
+msgid "Area"
+msgstr "Obszar"
+
+#: src/warnings_app.py:453
+msgid "Description"
+msgstr "Opis"
+
+#: src/warnings_app.py:454
+msgid "What to Do"
+msgstr "Co robić"
+
+#: src/warnings_app.py:455
+msgid "Contact"
+msgstr "Kontakt"
+
+#: src/warnings_app.py:461
+msgid "More Information"
+msgstr "Więcej informacji"
+
+#: src/warnings_watch.py:113
+msgid "Civil Protection"
+msgstr "Ochrona ludności"
+
+#: src/warnings_watch.py:114
+msgid "Weather Service"
+msgstr "Służba pogodowa"
+
+#: src/warnings_watch.py:114
+msgid "Flood Warning"
+msgstr "Powódź"
+
+#: src/warnings_watch.py:115
+msgid "Police"
+msgstr "Policja"
+
+#: src/warnings_watch.py:149
+#, python-format
+msgid "%d more warning"
+msgid_plural "%d more warnings"
+msgstr[0] "%d kolejne ostrzeżenie"
+msgstr[1] "%d kolejne ostrzeżenia"
+msgstr[2] "%d kolejnych ostrzeżeń"
+
+#: src/warnings_watch.py:150
+msgid "Open the app to see them"
+msgstr "Otwórz aplikację, aby je zobaczyć"

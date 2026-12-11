@@ -1,0 +1,9 @@
+[Unit]
+Description=Check for new warnings at the places of the Warnings app
+# Nothing to do until the app saved a place or the location
+ConditionPathExists=%h/.config/warnings-de/config.json
+
+[Service]
+Type=oneshot
+ExecStart=@BINDIR@/warnings-de --watch
+Nice=10
